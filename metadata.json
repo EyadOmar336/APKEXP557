@@ -1,0 +1,6 @@
+{
+  "name": "منظم المساحة الذكي",
+  "description": "تطبيق متطور لفحص وتنظيف مساحة الهاتف الذكي من الملفات المؤقتة، الملفات المكررة، والمجلدات الفارغة لتحسين الأداء.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
